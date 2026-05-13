@@ -1,0 +1,324 @@
+- name: Greek yogurt, 1 cup
+  nutrients:
+    - nutrient_id: calcium
+      amount: 300
+    - nutrient_id: vitamin_b12
+      amount: 1.3
+    - nutrient_id: fat
+      amount: 4.4
+    - nutrient_id: protein
+      amount: 17
+    - nutrient_id: carbs
+      amount: 6
+    - nutrient_id: fiber
+      amount: 0
+- name: Banana, medium
+  nutrients:
+    - nutrient_id: sodium
+      amount: 1.18
+    - nutrient_id: potassium
+      amount: 422.44
+    - nutrient_id: magnesium
+      amount: 31.86
+    - nutrient_id: calcium
+      amount: 5.9
+    - nutrient_id: vitamin_a
+      amount: 3.54
+    - nutrient_id: vitamin_c
+      amount: 10.27
+    - nutrient_id: vitamin_d
+      amount: 0
+    - nutrient_id: vitamin_k
+      amount: 0.59
+    - nutrient_id: vitamin_b12
+      amount: 0
+    - nutrient_id: fat
+      amount: 0.39
+    - nutrient_id: protein
+      amount: 1.29
+    - nutrient_id: carbs
+      amount: 26.95
+    - nutrient_id: fiber
+      amount: 3.07
+- name: Chia Seed (2.5 Tbsp)
+  nutrients:
+    - nutrient_id: calcium
+      amount: 189
+    - nutrient_id: potassium
+      amount: 122
+    - nutrient_id: fat
+      amount: 9
+    - nutrient_id: protein
+      amount: 5
+    - nutrient_id: carbs
+      amount: 13
+    - nutrient_id: fiber
+      amount: 10
+- name: Cottage cheese, 1/2 cup
+  nutrients:
+    - nutrient_id: sodium
+      amount: 360
+    - nutrient_id: fat
+      amount: 2.5
+    - nutrient_id: protein
+      amount: 13
+    - nutrient_id: carbs
+      amount: 5
+    - nutrient_id: fiber
+      amount: 0
+- name: Dill Pickle (Garlic)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 540
+- name: Table Salt (sprinkle)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 290
+    - nutrient_id: chloride
+      amount: 447
+- name: Hamburger Patty, 1/4 lb (85% lean, cooked, broiled)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 65.57
+    - nutrient_id: potassium
+      amount: 289.67
+    - nutrient_id: magnesium
+      amount: 18.26
+    - nutrient_id: calcium
+      amount: 16.6
+    - nutrient_id: vitamin_a
+      amount: 0
+    - nutrient_id: vitamin_c
+      amount: 0
+    - nutrient_id: vitamin_k
+      amount: 1
+    - nutrient_id: folate_b9
+      amount: 6.64
+    - nutrient_id: vitamin_b12
+      amount: 2.33
+    - nutrient_id: fat
+      amount: 11.64
+    - nutrient_id: protein
+      amount: 20.43
+    - nutrient_id: carbs
+      amount: 0
+    - nutrient_id: fiber
+      amount: 0
+- name: Unsweetened Coconut Flakes (2 tbsp)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 5
+    - nutrient_id: calcium
+      amount: 2
+    - nutrient_id: potassium
+      amount: 110
+    - nutrient_id: fat
+      amount: 10
+    - nutrient_id: protein
+      amount: 1
+    - nutrient_id: carbs
+      amount: 4
+    - nutrient_id: fiber
+      amount: 2
+- name: Fage 2% (3/4 cup)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 55
+    - nutrient_id: potassium
+      amount: 260
+    - nutrient_id: calcium
+      amount: 200
+    - nutrient_id: fat
+      amount: 3.5
+    - nutrient_id: protein
+      amount: 17
+    - nutrient_id: carbs
+      amount: 5
+- name: Ground Flax Seed (2 Tbsp)
+  nutrients:
+    - nutrient_id: vitamin_d
+      amount: 4
+    - nutrient_id: calcium
+      amount: 30
+    - nutrient_id: potassium
+      amount: 90
+    - nutrient_id: fat
+      amount: 5
+    - nutrient_id: protein
+      amount: 3
+    - nutrient_id: carbs
+      amount: 4
+    - nutrient_id: fiber
+      amount: 3
+- name: Keto Electrolytes Powder (1 Scoop)
+  nutrients:
+    - nutrient_id: calcium
+      amount: 100
+    - nutrient_id: magnesium
+      amount: 125
+    - nutrient_id: chloride
+      amount: 360
+    - nutrient_id: sodium
+      amount: 200
+    - nutrient_id: potassium
+      amount: 500
+- name: Avocado, raw, 1/2 avocado
+  nutrients:
+    - nutrient_id: sodium
+      amount: 7.04
+    - nutrient_id: potassium
+      amount: 487.43
+    - nutrient_id: magnesium
+      amount: 29.15
+    - nutrient_id: calcium
+      amount: 12.06
+    - nutrient_id: vitamin_c
+      amount: 10.05
+    - nutrient_id: vitamin_a
+      amount: 7.04
+    - nutrient_id: vitamin_k
+      amount: 21.11
+    - nutrient_id: folate_b9
+      amount: 81.41
+    - nutrient_id: vitamin_b12
+      amount: 0
+    - nutrient_id: fat
+      amount: 14.74
+    - nutrient_id: protein
+      amount: 2.01
+    - nutrient_id: carbs
+      amount: 8.58
+    - nutrient_id: fiber
+      amount: 6.74
+- name: Freshly squeezed lemon, 1 lemon
+  nutrients:
+    - nutrient_id: sodium
+      amount: 0.48
+    - nutrient_id: potassium
+      amount: 49.44
+    - nutrient_id: magnesium
+      amount: 2.88
+    - nutrient_id: calcium
+      amount: 2.88
+    - nutrient_id: vitamin_c
+      amount: 18.58
+    - nutrient_id: vitamin_a
+      amount: 0
+    - nutrient_id: vitamin_k
+      amount: 0
+    - nutrient_id: folate_b9
+      amount: 13
+    - nutrient_id: vitamin_b12
+      amount: 0
+    - nutrient_id: fat
+      amount: 0.12
+    - nutrient_id: protein
+      amount: 0.17
+    - nutrient_id: carbs
+      amount: 3.31
+    - nutrient_id: fiber
+      amount: 0.14
+- name: Tomato Slice, raw (1 medium slice)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 1
+    - nutrient_id: potassium
+      amount: 47
+    - nutrient_id: calcium
+      amount: 2
+    - nutrient_id: vitamin_a
+      amount: 8
+    - nutrient_id: vitamin_c
+      amount: 2.5
+    - nutrient_id: fat
+      amount: 0.04
+    - nutrient_id: protein
+      amount: 0.18
+    - nutrient_id: carbs
+      amount: 0.78
+    - nutrient_id: fiber
+      amount: 0.2
+- name: Romaine Lettuce, raw (1 cup shredded)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 3.76
+    - nutrient_id: potassium
+      amount: 116.09
+    - nutrient_id: magnesium
+      amount: 6.58
+    - nutrient_id: calcium
+      amount: 15.51
+    - nutrient_id: vitamin_c
+      amount: 1.88
+    - nutrient_id: vitamin_a
+      amount: 204.92
+    - nutrient_id: vitamin_k
+      amount: 48.18
+    - nutrient_id: folate_b9
+      amount: 136
+    - nutrient_id: vitamin_b12
+      amount: 0
+    - nutrient_id: vitamin_d
+      amount: 0
+    - nutrient_id: fat
+      amount: 0.14
+    - nutrient_id: protein
+      amount: 0.58
+    - nutrient_id: carbs
+      amount: 1.55
+    - nutrient_id: fiber
+      amount: 0.99
+- name: Broccoli, raw (1 cup chopped)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 30.03
+    - nutrient_id: potassium
+      amount: 287.56
+    - nutrient_id: magnesium
+      amount: 19.11
+    - nutrient_id: calcium
+      amount: 42.77
+    - nutrient_id: vitamin_a
+      amount: 28.21
+    - nutrient_id: vitamin_c
+      amount: 81.17
+    - nutrient_id: vitamin_k
+      amount: 92.46
+    - nutrient_id: folate_b9
+      amount: 57.33
+    - nutrient_id: vitamin_b12
+      amount: 0
+    - nutrient_id: vitamin_d
+      amount: 0
+    - nutrient_id: fat
+      amount: 0.34
+    - nutrient_id: protein
+      amount: 2.57
+    - nutrient_id: carbs
+      amount: 6.04
+    - nutrient_id: fiber
+      amount: 2.37
+- name: Zipfizz Peach Mango (1 serving)
+  nutrients:
+    - nutrient_id: sodium
+      amount: 70
+    - nutrient_id: potassium
+      amount: 950
+    - nutrient_id: magnesium
+      amount: 105
+    - nutrient_id: calcium
+      amount: 60
+    - nutrient_id: vitamin_a
+      amount: 675
+    - nutrient_id: vitamin_c
+      amount: 500
+    - nutrient_id: folate_b9
+      amount: 200
+    - nutrient_id: vitamin_b12
+      amount: 2500
+    - nutrient_id: carbs
+      amount: 3
+- name: Time in Sun (20 minutes)
+  nutrients:
+    - nutrient_id: vitamin_d
+      amount: 600

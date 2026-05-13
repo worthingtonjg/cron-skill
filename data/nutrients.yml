@@ -1,0 +1,72 @@
+- id: sodium
+  name: Sodium
+  category: electrolytes
+  unit_of_measure: mg
+  min: 1500
+- id: potassium
+  name: Potassium
+  category: electrolytes
+  unit_of_measure: mg
+  min: 4700
+- id: magnesium
+  name: Magnesium
+  category: electrolytes
+  unit_of_measure: mg
+  min: 420
+- id: calcium
+  name: Calcium
+  category: electrolytes
+  unit_of_measure: mg
+  min: 1300
+- id: chloride
+  name: Chloride
+  category: electrolytes
+  unit_of_measure: mg
+  min: 2300
+- id: vitamin_d
+  name: Vitamin D
+  category: vitamins
+  unit_of_measure: IU
+  min: 800
+- id: vitamin_c
+  name: Vitamin C
+  category: vitamins
+  unit_of_measure: mg
+  min: 90
+- id: vitamin_a
+  name: Vitamin A
+  category: vitamins
+  unit_of_measure: mcg RAE
+  min: 900
+- id: vitamin_k
+  name: Vitamin K
+  category: vitamins
+  unit_of_measure: mcg
+  min: 120
+- id: folate_b9
+  name: Folate / B9
+  category: vitamins
+  unit_of_measure: mcg DFE
+  min: 400
+- id: vitamin_b12
+  name: Vitamin B12
+  category: vitamins
+  unit_of_measure: mcg
+  min: 2.4
+- id: fat
+  name: Fat
+  category: macros
+  unit_of_measure: g
+- id: protein
+  name: Protein
+  category: macros
+  unit_of_measure: g
+- id: carbs
+  name: Carbs
+  category: macros
+  unit_of_measure: g
+- id: fiber
+  name: Fiber
+  category: macros
+  unit_of_measure: g
+  min: 28
